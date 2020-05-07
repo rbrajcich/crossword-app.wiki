@@ -14,3 +14,8 @@ $> ./run-tests.sh
 # Build server and tag docker image as crossword-app-server:local-build
 $> ./make-container.sh
 ```
+
+## Backend Container Builds
+Official Release Builds - https://hub.docker.com/r/rbrajcich/crossword-app-server/tags
+
+Development Pipeline Builds - https://hub.docker.com/r/rbrajcich/crossword-app-server-dev/tags
