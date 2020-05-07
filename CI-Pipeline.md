@@ -10,3 +10,6 @@ After running the tasks described in the "All Branches" section above, changes p
 - image:latest - Updated to refer to the overall latest major.minor.patch release version
 
 By tagging the images in this way, any use/dependency on this server can be configured to stay at a very specific release, or to guarantee a level of compatibility by allowing automatic updates on less significant semantic version categories without rolling major or minor versions, or to use the most up to date release across the board with the :latest tag.
+
+These official release versions are then pushed to this dockerhub repository, separate from the development builds:  
+[rbrajcich/crossword-app-server](https://hub.docker.com/r/rbrajcich/crossword-app-server/tags)
