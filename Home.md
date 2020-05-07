@@ -1,1 +1,2 @@
-Welcome to the crossword-app wiki!
+Useful pages:
+
